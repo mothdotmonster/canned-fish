@@ -1,7 +1,7 @@
 local usedCan = table.deepcopy(data.raw["item"]["barrel"])
 local usedCanRecipe = {
 	type = "recipe",
-	category = "recycling",
+	categories = {"recycling"},
 	name = "used-can-recycling",
 	enabled = false,
 	energy_required = 1,
@@ -14,13 +14,13 @@ local usedCanRecipe = {
 		type = "item",
 		name = "steel-plate",
 		amount = 1,
-		probability = .25
+		independent_probability = .25
 	}},
 	hide_from_player_crafting = true,
 	hidden_in_factoriopedia = true,
 	icons = {
 		{
-			icon = "__quality__/graphics/icons/recycling.png",
+			icon = "__recycler__/graphics/icons/recycling.png",
 			icon_size = 64
 		},
 		{
@@ -29,7 +29,7 @@ local usedCanRecipe = {
 			scale = .3
 		},
 		{
-			icon = "__quality__/graphics/icons/recycling-top.png",
+			icon = "__recycler__/graphics/icons/recycling-top.png",
 			icon_size = 64
 		}
 	}

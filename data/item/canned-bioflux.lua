@@ -8,6 +8,6 @@ cannedBioflux.subgroup = "canned-fish"
 
 -- set these to prevent player from feeding canned food to biters
 cannedBioflux.fuel_value = "0J"
-cannedBioflux.fuel_category = ""
+cannedBioflux.fuel_categories = ""
 
 data:extend{cannedBioflux, cannedBiofluxRecipe}

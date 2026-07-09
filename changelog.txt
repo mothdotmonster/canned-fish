@@ -1,28 +1,27 @@
 ---------------------------------------------------------------------------------------------------
+Version: 0.3.7
+  Compatibility:
+    - Factorio 2.1 support
+---------------------------------------------------------------------------------------------------
 Version: 0.3.6
-Date: 4/11/2026
   Locale:
     - Updated localization.
 ---------------------------------------------------------------------------------------------------
 Version: 0.3.5
-Date: 12/20/2025
   Locale:
     - Updated localization.
 ---------------------------------------------------------------------------------------------------
 Version: 0.3.4
-Date: 9/1/2025
   Balancing:
     - Used can recycling now has 25% probability instead of 100%.
   Bugfixes:
     - Used can recycling no longer shows up directly in Factoriopedia.
 ---------------------------------------------------------------------------------------------------
 Version: 0.3.3
-Date: 6/25/2025
   Locale:
     - Updated localization.
 ---------------------------------------------------------------------------------------------------
 Version: 0.3.2
-Date: 5/5/2025
   Features:
     - Added achievements.
   Locale:
@@ -31,12 +30,10 @@ Date: 5/5/2025
     - :)
 ---------------------------------------------------------------------------------------------------
 Version: 0.3.1
-Date: 4/16/2025
   Locale:
     - Minor grammatical fixes.
 ---------------------------------------------------------------------------------------------------
 Version: 0.3.0
-Date: 4/2/2025
   Features:
     - Bioflux can now be canned. Doing so requires an additional research to unlock.
       Canned bioflux can only be consumed by the player. It cannot be used in crafting recipes, nor fed to biters.
@@ -46,7 +43,6 @@ Date: 4/2/2025
     - Major code cleanup and refactoring.
 ---------------------------------------------------------------------------------------------------
 Version: 0.2.3
-Date: 2/18/2025
   Balancing:
     - Canning fish is now locked behind a technology, available after steel.
 ---------------------------------------------------------------------------------------------------
